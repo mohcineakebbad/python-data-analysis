@@ -1,0 +1,17 @@
+{
+    "MGSI-A":{
+        "Effectif":8,
+        "Note_Moyenne":12.43,
+        "Note_Mediane":13.0
+    },
+    "MGSI-B":{
+        "Effectif":8,
+        "Note_Moyenne":13.14,
+        "Note_Mediane":14.0
+    },
+    "MGSI-C":{
+        "Effectif":8,
+        "Note_Moyenne":12.5,
+        "Note_Mediane":12.5
+    }
+}
